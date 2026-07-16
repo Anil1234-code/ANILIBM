@@ -3,9 +3,264 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>congrats</title>
+    <title>The Pitch — Minimal Football Journal</title>
+    <style>
+        /* Base Reset & Variables */
+        :root {
+            --bg-color: #faf9f6; /* Warm off-white */
+            --text-color: #1a1a1a;
+            --accent-color: #004f2d; /* Deep pitch green */
+            --border-color: #e0deda;
+            --font-serif: "Georgia", serif;
+            --font-sans: "Helvetica Neue", Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        /* Container */
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            border-bottom: 2px solid var(--text-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 700;
+            text-transform: lowercase;
+            letter-spacing: -1px;
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Main Content Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+        }
+
+        /* Editorial Article Section */
+        .featured-article {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            font-weight: 400;
+            letter-spacing: -0.5px;
+        }
+
+        .meta {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .lead-text {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        /* Sidebar - Fixtures/Tables */
+        .sidebar-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .sidebar-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-bottom: 1px solid var(--text-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Simple Custom List */
+        .list-item {
+            list-style: none;
+            padding: 0.75rem 0;
+            border-bottom: 1px dashed var(--border-color);
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .list-item:last-child {
+            border-bottom: none;
+        }
+
+        .team-name {
+            font-weight: 500;
+        }
+
+        .score {
+            font-family: monospace;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 5rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.5rem;
+            font-size: 0.8rem;
+            color: #777;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 1.5rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <form action="./index.html"> </form>
-    <h1>congratss</h1>
+
+    <div class="wrapper">
+        
+        <header>
+            <a href="#" class="logo">the pitch.</a>
+            <nav>
+                <a href="#">Analysis</a>
+                <a href="#">Fixtures</a>
+                <a href="#">About</a>
+            </nav>
+        </header>
+
+        <div class="grid">
+            
+            <main>
+                <article class="featured-article">
+                    <span class="category">Tactical Analysis</span>
+                    <h1>The death of the classic number ten, and what comes next</h1>
+                    <div class="meta">Written by J. Harrison • July 15, 2026</div>
+                    <p class="lead-text">
+                        As modern pressing systems demand hyper-athleticism from every position, the traditional, languid playmaker has been phased out. We explore how modern managers are redesigning the creative engine room.
+                    </p>
+                </article>
+
+                <article class="featured-article">
+                    <span class="category">Opinion</span>
+                    <h1>Why mid-week cold nights still define the soul of the game</h1>
+                    <div class="meta">Written by M. Rossi • July 12, 2026</div>
+                    <p class="lead-text">
+                        Away from the sterile stadium lights of multi-billion dollar arenas, the true spirit of football is preserved in the shivering stands of local clubs under freezing rain.
+                    </p>
+                </article>
+            </main>
+
+            <aside>
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Recent Results</h3>
+                    <ul>
+                        <li class="list-item">
+                            <span class="team-name">London FC vs Madrid Athletic</span>
+                            <span class="score">2 - 1</span>
+                        </li>
+                        <li class="list-item">
+                            <span class="team-name">Munich City vs Milano United</span>
+                            <span class="score">0 - 0</span>
+                        </li>
+                        <li class="list-item">
+                            <span class="team-name">Paris Union vs Amsterdam FC</span>
+                            <span class="score">3 - 1</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3 class="sidebar-title">Upcoming Fixtures</h3>
+                    <ul>
+                        <li class="list-item">
+                            <span class="team-name">Dortmund SV vs Turin FC</span>
+                            <span class="score">Sat 15:00</span>
+                        </li>
+                        <li class="list-item">
+                            <span class="team-name">Barcelona United vs Lisbon CP</span>
+                            <span class="score">Sun 19:45</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+
+        <footer>
+            <span>© 2026 The Pitch Journal.</span>
+            <span>Independent football writing.</span>
+        </footer>
+
+    </div>
+<
+</style>
 </body>
+</html>

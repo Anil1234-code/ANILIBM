@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of the Unexplained | Mysteries of Nepal</title>
+    <style>
+        :root {
+            --bg-color: #060709;
+            --text-color: #e2e8f0;
+            --accent-color: #94a3b8;
+            --card-bg: rgba(15, 23, 42, 0.8);
+            --font-serif: 'Georgia', serif;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: 
+                linear-gradient(rgba(6, 7, 9, 0.88), rgba(6, 7, 9, 0.88)),
+                url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=1200&auto=format&fit=crop') no-repeat center center fixed;
+            background-size: cover;
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            padding: 5rem 1rem;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        header h1 {
+            font-family: var(--font-serif);
+            font-size: 2.4rem;
+            font-weight: 400;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.6rem;
+            color: #ffffff;
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-size: 0.95rem;
+            font-style: italic;
+            letter-spacing: 0.3px;
+        }
+
+        .mystery-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .mystery-card {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .mystery-card:hover {
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .mystery-meta {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-color);
+            margin-bottom: 0.6rem;
+        }
+
+        .mystery-card h2 {
+            font-family: var(--font-serif);
+            font-size: 1.65rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .mystery-card p {
+            font-size: 1rem;
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-more {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid var(--accent-color);
+            padding-bottom: 2px;
+            transition: border-color 0.2s ease;
+        }
+
+        .read-more:hover {
+            border-color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 6rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Echoes of the Unexplained</h1>
+            <p>A minimalist archive of the anomalies hidden within the history of Nepal.</p>
+        </header>
+
+        <main class="mystery-grid">
+            <!-- Mystery 1 -->
+            <article class="mystery-card">
+                <div class="mystery-meta">Mustang • Archaeological Enigma</div>
+                <h2>The Sky Caves of Upper Mustang</h2>
+                <p>Perched 150 feet above the valley floor, roughly 10,000 man-made chambers are carved directly into sheer, crumbling sandstone cliffs. Archaeologists have uncovered human remains showing signs of ancient sky burials dating back thousands of years. The ultimate question remains unsolved: Who built them, and how did they scale these deadly heights without modern climbing gear?</p>
+                <a href="#" class="read-more">Investigate the cliffs</a>
+            </article>
+
+            <!-- Mystery 2 -->
+            <article class="mystery-card">
+                <div class="mystery-meta">Kathmandu • The Royal Tragedy</div>
+                <h2>The Narayanhiti Palace Massacre</h2>
+                <p>On June 1, 2001, the course of modern history changed in a flash of gunfire inside the royal palace. Nine members of the royal family, including King Birendra and Queen Aishwarya, were killed. While official investigations pointed to a tragic, drug-fueled breakdown by the Crown Prince, inconsistencies in physical evidence and missing security details leave lingering doubts that spark debate to this day.</p>
+                <a href="#" class="read-more">Read the archive</a>
+            </article>
+
+            <!-- Mystery 3 -->
+            <article class="mystery-card">
+                <div class="mystery-meta">Jumla • The Vanishing Intellect</div>
+                <h2>The Disappearance of Dor Bahadur Bista</h2>
+                <p>In January 1995, Nepal's pioneering anthropologist and social scientist, Dor Bahadur Bista, boarded a bus in Nepalgunj heading toward Chisapani—and vanished completely from the face of the earth. Known for challenging entrenched social systems, his abrupt disappearance left behind zero traces, fueling decades of theories ranging from voluntary isolation to deep political conspiracies.</p>
+                <a href="#" class="read-more">Follow the trail</a>
+            </article>
+        </main>
+
+        <footer>
+            <p>Lost in the shadows of the Himalayas. Keep searching.</p>
+        </footer>
+    </div>
