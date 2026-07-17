@@ -1,89 +1,107 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
+/* Base Page Settings */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background-color: #0d131a; /* Dark background matching the image */
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
 }
 
-body{
-    background:#f4f4f4;
+/* Header Wrapper */
+.site-header {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    padding: 60px 20px 20px 20px;
+    text-align: center;
+    box-sizing: border-box;
 }
 
-header{
-    background:#6b0080;
-    color:white;
-    padding:20px;
-    text-align:center;
+/* The Background Map - Placed exactly in the top right */
+.map-bg {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 200px; /* Adjust size as needed */
+    height: 120px;
+    background-image: url('nepal-map.png'); /* Ensure your image name matches this */
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.15; /* Low opacity blends it subtly into the dark theme */
+    z-index: 1;
+    pointer-events: none; /* Prevents it from interfering with clicks */
 }
 
-nav{
-    margin-top:10px;
+/* Header Typography */
+.site-header h1 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
+.site-header .subtitle {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #94a3b8;
+    position: relative;
+    z-index: 2;
 }
 
-.hero{
-    height:400px;
-    background:linear-gradient(rgba(214, 85, 85, 0.5),rgba(202, 94, 94, 0.5)),
-    url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1200&q=80");
-    background-size:cover;
-    background-position:center;
-    color:white;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
+/* Article Container */
+.content-container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    box-sizing: border-box;
 }
 
-.hero h2{
-    font-size:45px;
+/* Main Post Card */
+.info-card {
+    background-color: #161f2c; /* Slightly lighter dark blue for the card */
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
-.hero p{
-    margin:15px 0;
-    font-size:20px;
+.category {
+    display: block;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #94a3b8;
+    margin-bottom: 15px;
 }
 
-button{
-    padding:12px 25px;
-    background:#e6ce72;
-    border:none;
-    border-radius:5px;
-    cursor:pointer;
-    font-size:18px;
+.info-card h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 600;
 }
 
-.cards{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    padding:40px;
-    flex-wrap:wrap;
+.info-card p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin-bottom: 20px;
 }
 
-.card{
-    background:white;
-    width:280px;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 5px 10px rgba(0,0,0,.2);
-    text-align:center;
+/* Footer Link inside Card */
+.image-link {
+    display: inline-block;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin-top: 10px;
+    transition: color 0.2s ease;
 }
 
-.card:hover{
-    transform:translateY(-10px);
-    transition:.3s;
-}
-
-footer{
-    background:#f36767;
-    color:rgb(238, 112, 112);
-    text-align:center;
-    padding:20px;
+.image-link:hover {
+    color: #e2e8f0;
 }

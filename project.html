@@ -1,25 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Login Page</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        /* The body handles the background map */
+        body {
+            /* Replace 'nepal-map.jpg' with your image path or a URL */
+            background-image: url("istockphoto-477705536-612x612.jpg"); 
+            
+            /* Ensures the map covers the screen cleanly without repeating */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+            /* Centers the login box perfectly on the screen */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Semi-transparent container so the text is readable over the map */
+        .login-container {
+            background-color: rgba(255, 255, 255, 0.9); /* 90% solid white */
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 340px;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 24px;
+            color: rgb(226, 9, 9);
+            text-align: center;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 600;
+            color: rgb(226, 9, 9);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"], 
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box; /* Prevents input from stretching outside the box */
+            font-size: 14px;
+        }
+
+        input[type="text"]:focus, 
+        input[type="email"]:focus {
+            border-color: #dc143c;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #dc143c; /* Crimson red matching the Nepal flag */
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.2s ease;
+        }
+
+        input[type="submit"]:hover { 
+            background-color: #b00f30;
+        } 
+
+        .title{
+            position: absolute;
+            top: 2rem;
+            font-size: 100px;
+        }
+        .login-container{
+            background-image: url(messi.jpg);
+            background-size: contain;
+        }
+    </style>
 </head>
-
 <body>
-    <h2>Login Page</h2>
-    <form action="projectindex.html ">
-        <label for="fname">First Name</label><br>
-        <input type="text" id="fname" name="fname" required><br>
 
-        <label for="lname">Last Name</label><br>
-        <input type="text" id="lname" name="lname" required><br>
+    <h1 class="title">About Nepal</h1>
+    <div class="login-container">
+        <h2>Login Page</h2>
+        <form action="projectindex.html">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" required>
 
-        <label for="email">Email</label><br>
-        <input type="email" id="email" name="email" required><br>
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" required>
 
-        <input type="submit" value="submit">
-    </form>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
 
-    <a href="./projectindex.html"></a>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
 </body>
 </html>
